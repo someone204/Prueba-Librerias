@@ -1,0 +1,7 @@
+import random #se importa una libreria con el nombre random
+
+nombres = ["Juan", "Maria", "Pedro", "Laura", "Carlos"] #se hace una lista de nombres
+
+nombre_aleatorio = random.choice(nombres) #se hace este código con el fin de de escoger un nombe random
+
+print(f"Un nombre aleatorio de la lista es: {nombre_aleatorio}") #se imprime ese nombre aleatorio
